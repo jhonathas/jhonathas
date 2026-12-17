@@ -8,6 +8,8 @@ Senior Software Engineer focused on **Elixir**, **Phoenix**, **LiveView**, and *
 
 ### `jhonathas@github:~$ ls projects/`
 
+![Featured projects: Pepe Agent, Buskaza, NexusVSM and AdFácil](./featured-projects.svg)
+
 [Pepe Agent](https://pep-agent.com/) — Open-source AI agent. [Source](https://github.com/pepe-agent/pepe)
 
 [Buskaza](https://www.buskaza.com.br/) — Real estate platform for buying, renting and new developments.
