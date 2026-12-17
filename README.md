@@ -8,9 +8,14 @@ Senior Software Engineer focused on **Elixir**, **Phoenix**, **LiveView**, and *
 
 ### `jhonathas@github:~$ ls projects/`
 
-![Featured projects: Pepe Agent, downstream and anubis-mcp](./projects.svg)
+[Pepe Agent](https://pep-agent.com/) — Open-source AI agent. [Source](https://github.com/pepe-agent/pepe)
 
-[Pepe Agent](https://github.com/pepe-agent/pepe) · [downstream](https://github.com/jhonathas/downstream) · [anubis-mcp](https://github.com/jhonathas/anubis-mcp)
+[Buskaza](https://www.buskaza.com.br/) — Real estate platform for buying, renting and new developments.
+
+[NexusVSM](https://nexusvsm.com.br/) — SaaS for digital value stream mapping and industrial flow intelligence.
+
+[AdFácil](https://adfacil.com.br/) — Guided ad creation and results tracking for small businesses.
+
 
 ### `jhonathas@github:~$ cat stack`
 
