@@ -1,16 +1,22 @@
-## Hi there 👋
+![Jhonathas Matos — Senior Software Engineer](./header.svg)
 
-<!--
-**jhonathas/jhonathas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Pepe Agent](https://pep-agent.com) · [Open source](https://github.com/pepe-agent/pepe)
 
-Here are some ideas to get you started:
+### `jhonathas@github:~$ whoami`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Senior Software Engineer focused on **Elixir**, **Phoenix**, **LiveView**, and **distributed systems**.
+
+### `jhonathas@github:~$ ls projects/`
+
+| Project | Description |
+| --- | --- |
+| **[Pepe Agent](https://github.com/pepe-agent/pepe)** | Open-source AI agent runtime · [Website](https://pep-agent.com) |
+| **[downstream](https://github.com/jhonathas/downstream)** | Elixir client for streaming downloads; fork with redirect support |
+| **[anubis-mcp](https://github.com/jhonathas/anubis-mcp)** | Elixir Model Context Protocol SDK; fork |
+
+### `jhonathas@github:~$ cat stack`
+
+`Elixir` · `Phoenix` · `LiveView` · `Distributed systems` · `AI agents`
+
+---
+<sub>Cabo Frio, RJ · Brazil</sub>
